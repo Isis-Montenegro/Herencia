@@ -10,15 +10,15 @@ public class TestAhorros {
 		
 		double monto = 100.0;
 		
-		Padre padre = new Padre(10,2);
+		Padre padre = new Padre("Carlos",2, 10);
 		padre.ahorrar(monto);
 		System.out.println("Padre -> " + padre);
 		
-		Hija hija = new Hija(8,5);
+		Hija hija = new Hija("Ana", 8, 5);
 		hija.ahorrar(monto);
 		System.out.println("Hija  -> " + hija);
 		
-		Hijo hijo = new Hijo(9,5,9);
+		Hijo hijo = new Hijo("Mateo", 9, 5, 9);
 		hijo.ahorrar(monto);
 		System.out.println("Hijo  -> " + hijo);
 		

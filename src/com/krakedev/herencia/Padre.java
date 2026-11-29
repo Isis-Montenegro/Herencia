@@ -5,19 +5,29 @@ public class Padre {
 	private int defectos;
 	private int virtudes;
 	private double totalAhorrado;
+	private String nombre;
 	
 	
 	@Override
 	public String toString() { 
-		return "Defectos: " + defectos + " Virtudes: " + virtudes + " Total Ahorrado: " + totalAhorrado;
+		return "Nombre: " + nombre + ", Defectos: " + defectos + ", Virtudes: " + virtudes + ", Total Ahorrado: " + totalAhorrado;
 	}
 	
 	
-	public Padre(int virtudes,int defectos) { 
+	public Padre(String nombre, int virtudes,int defectos) { 
 		
+		this.nombre = nombre;
 		this.defectos = defectos;
 		this.virtudes = virtudes;
 		
+		
+	}
+	
+	public String getNombre() {
+		return nombre;
+	}
+	public void setNombre(String nombre) {
+		this.nombre = nombre;
 	}
 	
 	public double getTotalAhorrado() {
@@ -49,6 +59,7 @@ public class Padre {
 		
 		System.out.println("Virtudes: " + virtudes);
 		System.out.println("Defectos: " + defectos);
+		System.out.println("Nombre: " + nombre);
 	}
 	
 	public void guardarSecreto() { 

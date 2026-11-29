@@ -7,7 +7,7 @@ public class TestConstructor {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		
-		Hija h = new Hija(8,7);
+		Hija h = new Hija("Ana", 8,7);
 
 		System.out.println(h);
 	}

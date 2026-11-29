@@ -8,7 +8,7 @@ public class TestToString {
 		// TODO Auto-generated method stub
 
 		
-		Padre padre = new Padre(8,5);
+		Padre padre = new Padre("Carlos", 8,5);
 		System.out.println(padre);
 	
 	}
