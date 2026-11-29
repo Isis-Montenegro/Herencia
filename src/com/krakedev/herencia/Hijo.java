@@ -19,6 +19,6 @@ public class Hijo extends Padre {
 
 	@Override
 	public String toString() {
-		return super.toString() + ", Juguetes: " + juguetes;
+		return super.toString() + ",  Juguetes: " + juguetes;
 	}
 }

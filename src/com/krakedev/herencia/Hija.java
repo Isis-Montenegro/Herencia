@@ -16,11 +16,16 @@ public class Hija extends Padre{
 		
 		
 	}
-
+	
 	@Override
 	public String toString() {
-		return "Defectos: " + getDefectos() + " Virtudes: " + getVirtudes();
-	 }
+	    return super.toString();
+	}
+
+	//@Override
+	//public String toString() {
+		//return "Defectos: " + getDefectos() + " Virtudes: " + getVirtudes();
+	 //}
 	
 	
 	
